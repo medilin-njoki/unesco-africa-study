@@ -1,3 +1,4 @@
 .~*.twbr
 source/SDG*
+source/*.csv
 .DS_Store
